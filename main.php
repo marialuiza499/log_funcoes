@@ -2,5 +2,13 @@
 
 //Funções em php
 echo "Na aula do dia 23/04/2026 eu aprendi a mexer no GitHub/Git e desenvolver funções no PHP! :)";
+function Somar ($a,$b,$c){
+    return$a+$b+$c;
+}
+echo "resultado: ", Somar (5,7,3);
+function Subtrair($a,$b){
+    return $a-$b;
+}
+echo "resultado: ", Subtrair(10, 5);
 
 ?>
