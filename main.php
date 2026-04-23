@@ -10,5 +10,9 @@ function Subtrair($a,$b){
     return $a-$b;
 }
 echo "resultado: ", Subtrair(10, 5);
+function Dividir($a,$b){
+    return $a/$b;
+}
+echo "resultado: ", Dividir(10, 5);
 
 ?>
