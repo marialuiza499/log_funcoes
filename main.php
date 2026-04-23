@@ -14,5 +14,10 @@ function Dividir($a,$b){
     return $a/$b;
 }
 echo "resultado: ", Dividir(10, 5);
+echo "resultado: ", Subtrair(10, 5);
+function Multiplicar($a,$b){
+    return $a*$b;
+}
+echo "resultado: ", Multiplicar (10, 5);
 
 ?>
